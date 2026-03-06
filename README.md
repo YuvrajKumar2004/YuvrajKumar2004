@@ -1,31 +1,48 @@
 <h1 align="center">Hi 👋, I'm Yuvraj Kumar</h1>
-<h3 align="center">Aspiring Software Engineer | Backend Development Enthusiast</h3>
+<h3 align="center">Aspiring Software Developer | Java Backend Development | Problem Solver</h3>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 Electronics and Communication Engineering undergraduate at **NIT Agartala**
-- 💻 Passionate about **Backend Development and Problem Solving**
-- ⚙️ Tech Stack: **Java, Spring Boot, Hibernate, SQL, C++**
-- 🧠 Currently strengthening my **Data Structures & Algorithms**
-- 🚀 Actively seeking **Software Engineering Internship opportunities**
+🎓 Electronics and Communication Engineering undergraduate at **NIT Agartala**
+
+💻 I am passionate about **Software Development, Backend Engineering, and Problem Solving**. I enjoy designing efficient systems and building practical applications using modern development frameworks.
+
+⚙️ **Technical Skills**
+
+- Programming: Java, C++, SQL
+- Backend Development: Spring Boot, Hibernate (JPA), REST APIs
+- Core Computer Science: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems
+- Tools: Git, GitHub, VS Code
+
+🚀 Currently working on **Smart Trip Planner**, a backend system for intelligent travel planning and itinerary management.
+
+🌱 Continuously improving my understanding of **system design, scalable backend architecture, and algorithmic problem solving**.
+
+📌 Actively seeking **Software Engineering Internship opportunities**.
 
 ---
 
 ### 🛠️ Tech Stack
 
-#### Programming Languages
+**Languages**
 - Java  
 - C++  
 - SQL  
 
-#### Backend Development
+**Backend Development**
 - Spring Boot  
 - Hibernate / JPA  
 - REST APIs  
 
-#### Tools & Technologies
+**Core Computer Science**
+- Data Structures & Algorithms  
+- Object-Oriented Programming  
+- DBMS  
+- Operating Systems  
+
+**Tools**
 - Git  
 - GitHub  
 - IntelliJ IDEA  
@@ -37,32 +54,32 @@
 
 #### Smart Trip Planner *(Currently Developing)*
 
-A smart travel planning system that helps users efficiently organize trips by generating itineraries, managing travel plans, and providing destination insights.
+A smart travel planning system that helps users efficiently organize trips by generating itineraries and managing travel activities.
 
 - Developing backend services using **Java and Spring Boot**
-- Designing REST APIs for trip creation, itinerary management, and travel recommendations
-- Implementing relational database models for destinations, activities, and trip data
-- Building a modular and scalable backend architecture
+- Designing REST APIs for trip creation and itinerary management
+- Implementing relational database models for trip and destination data
+- Building a scalable backend architecture
 
 ---
 
 #### Campus Placement Portal
 
-A system designed to streamline campus placement management within an institution.
+A system designed to streamline campus placement management.
 
-- Manages student profiles, company data, and placement records
-- Implements backend logic for registration, authentication, and data management
+- Manages student profiles, company details, and placement records
+- Backend logic for registration and data management
 - Built using **Java and relational databases**
 
 ---
 
 #### Expense Split & Settlement System
 
-A backend system inspired by Splitwise to manage shared expenses among multiple users.
+A backend application inspired by Splitwise to manage shared expenses.
 
 - Built using **Spring Boot**
-- Integrated **Hibernate / JPA** for database interaction
-- Designed relational database schema to track expenses and settlements
+- Integrated **Hibernate / JPA**
+- Designed relational database schema for expense tracking
 
 ---
 
@@ -80,9 +97,9 @@ A backend system inspired by Splitwise to manage shared expenses among multiple 
 
 ### 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/yuvraj-kumar-3b02b7263/
-- GitHub: https://github.com/YuvrajKumar2004
+- LinkedIn: https://www.linkedin.com/in/yuvraj-kumar-3b02b7263  
+- GitHub: https://github.com/YuvrajKumar2004  
 
 ---
 
-⭐ Always learning, building, and improving as a developer.
+⭐ Always learning, building, and improving as a software developer.
