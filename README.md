@@ -12,9 +12,9 @@
 ⚙️ **Technical Skills**
 
 - Programming: Java, C++, SQL
-- Backend Development: Spring Boot, Hibernate (JPA), REST APIs
+- Backend Development: Spring Boot,Spring Data JPA/Hibernate (JPA),Spring Security, REST APIs,MicroService
 - Core Computer Science: Data Structures & Algorithms, Object-Oriented Programming, DBMS, Operating Systems
-- Tools: Git, GitHub, VS Code
+- Tools: Git, GitHub,IntelliJ IDEA, VS Code
 
 🚀 Currently working on **Smart Trip Planner**, a backend system for intelligent travel planning and itinerary management.
 
@@ -33,8 +33,10 @@
 
 **Backend Development**
 - Spring Boot  
-- Hibernate / JPA  
-- REST APIs  
+- Hibernate / JPA 
+- REST APIs
+- Spring Security
+- MicroServices
 
 **Core Computer Science**
 - Data Structures & Algorithms  
