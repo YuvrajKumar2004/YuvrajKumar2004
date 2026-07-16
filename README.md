@@ -66,20 +66,20 @@
 
 ### 📌 Featured Projects
 
-#### 🔍 [QueryBridge](#) *(NIC Internship — Completed)*
+#### 🔍 [QueryBridge](https://github.com/YuvrajKumar2004/QUERY_BRIDGE) *(NIC Internship — Completed)*
 An AI-powered natural language-to-SQL platform built during my internship at the National Informatics Centre.
 - Translates natural language queries into SQL using **Ollama LLM**
 - Implements **RBAC and JWT authentication** for secure access
 - Built with a **Flask** backend
 
-#### 🧳 [Smart Trip Planner](#) *(In Progress)*
+#### 🧳 [Smart Trip Planner](https://github.com/YuvrajKumar2004/Smart_Trip_Planner) *(In Progress)*
 A smart travel planning system that helps users efficiently organize trips by generating itineraries and managing travel activities.
 - Backend services built with **Java and Spring Boot**
 - REST APIs for trip creation and itinerary management
 - Relational database models for trip and destination data
 - Designed for scalability
 
-#### 🎓 [Campus Placement Portal](#)
+#### 🎓 [Campus Placement Portal](https://github.com/YuvrajKumar2004/campusplacementportal)
 A system that streamlines campus placement management for students and recruiters.
 - Manages student profiles, company details, and placement records
 - Backend logic for registration and data handling
